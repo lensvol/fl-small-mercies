@@ -36,6 +36,9 @@ export class ChangePointsAnnotationFixer implements INetworkAware, IStateAware {
         interceptor.onResponseReceived("/api/storylet/choosebranch", (_, response: IChooseBranchResponse) => {
             return this.branchResultHander(response);
         });
+        interceptor.onResponseReceived("/api/storylet/sendinternalsocialact", (_, response: IChooseBranchResponse) => {
+            return this.branchResultHander(response);
+        });
 
         // Auto-fire cards in Opportunity Deck are implemented as a sudden branch result response to `/begin` call.
         // TODO: Implement disambiguation on the API interceptor

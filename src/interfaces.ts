@@ -230,6 +230,12 @@ export interface IEndStorylet {
     canGoAgain: boolean;
 }
 
+export interface ISendSocialActRequest {
+    branchId: number;
+    targetCharacterId: number;
+    userMessage: string;
+}
+
 export type IMessageResult =
     | IRollSuccessMessage
     | IRollFailureMessage
