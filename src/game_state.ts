@@ -803,6 +803,10 @@ export class GameStateController {
         interceptor.onResponseReceived("/api/storylet/choosebranch", (_, response) =>
             this.parseChooseBranchResponse(response)
         );
+        interceptor.onResponseReceived("/api/storylet/sendinternalsocialact", (_, response) => {
+            this.parseChooseBranchResponse(response);
+        });
+
         interceptor.onResponseReceived("/api/storylet", (_, response) => this.parseStoryletResponse(response));
         interceptor.onResponseReceived("/api/storylet/begin", (_, response) => this.parseStoryletResponse(response));
         interceptor.onResponseReceived("/api/storylet/goback", (_, response) => this.parseStoryletResponse(response));

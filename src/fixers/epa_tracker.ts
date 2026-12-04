@@ -389,6 +389,7 @@ export class EpaTrackerFixer implements IStateAware, INetworkAware, IMutationAwa
         };
 
         interceptor.onResponseReceived("/api/storylet/choosebranch", branchProcessor);
+        interceptor.onResponseReceived("/api/storylet/sendinternalsocialact", branchProcessor);
         interceptor.onResponseReceived("/api/agents/branch", branchProcessor);
     }
 
